@@ -4,3 +4,12 @@
 また，公式のサンプルコードでは日本語対応(`wchar_t*`への対応)ができていなかったため，正しく表示されるように変更しました．
 
 基本的な動作は公式サンプルと同じです．コンパイル時に`ws2_32.lib` `iphlpapi.lib`をリンクすることを忘れずに
+
+CMakeでのコンパイル
+```sh
+mkdir build
+cd build 
+cmake ..
+cmake --build . --config Release
+```
+実行ファイルは`build/Release`に配置されます
